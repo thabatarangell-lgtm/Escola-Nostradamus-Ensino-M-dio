@@ -1,0 +1,182 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(250, 245, 239);
+    padding: 0;
+    margin: 0
+}
+
+.content {
+    margin-left: 300px;
+    padding: 20px;
+}
+
+.sidebar {
+    height: 100%;
+    width: 200px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgb(15, 15, 58);
+    padding: 20px;
+}
+
+.sidebar ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar li {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    padding: 15px 15px;
+    text-decoration: none;
+    font-size: 18px;
+    color: rgb(241, 232, 103);
+    display: block;
+}
+
+.sidebar a:hover {
+    background-color: rgb(36, 36, 94);
+}
+
+h1 {
+    background-color: rgb(15, 15, 58);
+    color: #ffffff;
+    padding: 20px;
+    margin: 0;
+}
+
+.imagem-container {
+    margin-top: 50px;
+}
+
+img {
+    margin: 10px;
+    width: 50%; 
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.container {
+    background-color: rgb(236, 221, 201);
+    width: 50%;
+    margin-top: 60px;
+    max-width: 500px;
+    padding: 30px 50px;
+    margin-bottom: 20px;
+
+}
+
+.botao {
+    background-color: rgb(19, 19, 100);
+    color: rgb(237, 253, 253);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 30px;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+
+.botao:hover {
+    background-color: rgb(53, 53, 134);
+}
+
+button {
+    background-color: rgb(19, 19, 100);
+    color: rgb(237, 253, 253);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 30px;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+h3 {
+    background-color:rgb(214, 213, 146);
+    color: #ffffff;
+    padding: 20px;
+    margin: 0;
+    text-align: center;
+}
+
+.horarios {
+    text-align: center;
+    margin-top: 50px;
+    font-size:larger;
+    font-weight: 500;
+    background-color: rgb(33, 33, 83);
+    color: #ffffff;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 5px;
+    width: 50%; 
+    display: block;
+}
+
+footer {
+    margin-top: 40px; 
+    background-color: rgb(73, 73, 145);
+    color: white; 
+    padding: 10px 20px; 
+    font-size: 14px; 
+}
+
+.cabecalho {
+    background-color: rgb(33, 33, 83);
+    color: rgb(250, 223, 70);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 40px;
+    font-weight: bold;
+    margin-left: 300px;
+}
+
+.menu-navegacao a {
+    color: rgb(255, 255, 255); 
+    text-decoration: none;
+    margin-left: 20px; 
+    padding: 8px 12px;
+    transition: background-color 0.3s;
+}
+
+
+.menu-navegacao a:hover {
+    background-color: #2e467a;
+    border-radius: 4px;
+}
+
+.botao-principal {
+    background-color: #ffffff; 
+    border-radius: 4px; 
+    font-weight: bold;
+}
+
+.botao-principal:hover {
+    background-color: #110e24;
+}
+
+.icone {
+    width: 70px;
+}
+
